@@ -1,0 +1,37 @@
+# Streamlit secrets (must never be committed)
+.streamlit/secrets.toml
+
+# Local notebook helper with hardcoded creds — not used by the streamlit app
+mos_db_config.py
+
+# Local data — these are snapshots that contain internal info
+parquets/
+oct traces/
+*.parquet
+*.csv
+*.xlsx
+*.html
+*.jrp
+*.png
+*.jpg
+
+# Notebooks with embedded outputs / scratch
+*.ipynb
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Other
+memory/
